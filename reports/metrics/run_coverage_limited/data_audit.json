@@ -1,0 +1,79 @@
+{
+  "source_rows": 6155540,
+  "source_users": 900000,
+  "source_items": 74745,
+  "source_click_rate": 0.2,
+  "sample_duplicate_events_removed": 0,
+  "catalog_rows": 4000,
+  "sample_events": 275365,
+  "catalog_nulls": {
+    "item_id": 0,
+    "item_title": 0,
+    "item_tags": 0,
+    "likes_level": 0,
+    "views_level": 0,
+    "txt_emb_BERT": 0,
+    "img_emb_CLIPRN50": 0,
+    "item_title_cn": 0
+  },
+  "event_nulls": {
+    "user_id": 0,
+    "item_id": 0,
+    "timestamp": 0,
+    "hist_seq": 0,
+    "hist_seq_ts": 0,
+    "label": 0
+  },
+  "zero_image_vectors": 0,
+  "zero_text_vectors": 0,
+  "source_metadata": {
+    "items": {
+      "bytes": 619389237,
+      "footer_sha256": "cda47d4c8ee58c76d003ba968707d6d7fc18c4405b0058a1be07386cbfebdfd7"
+    },
+    "interactions": {
+      "bytes": 252270238,
+      "footer_sha256": "4573fe470da86ad5a8ae84cb5b091dc2538564a56eb14eab45e85d283613da16"
+    }
+  },
+  "boundaries": {
+    "t1": 1662557224361,
+    "t2": 1662801084860,
+    "discarded_for_group_time_protocol": 127039
+  },
+  "splits": {
+    "train": {
+      "rows": 137638,
+      "users": 123010,
+      "items": 2268,
+      "click_rate": 0.19513506444441214,
+      "timestamp_min": 1635975994295,
+      "timestamp_max": 1662557218515,
+      "future_history_entries_filtered": 0,
+      "target_history_entries_removed": 0,
+      "history_catalog_coverage": 0.043492976951735325
+    },
+    "validation": {
+      "rows": 5038,
+      "users": 4949,
+      "items": 342,
+      "click_rate": 0.16772528781262405,
+      "timestamp_min": 1662557251617,
+      "timestamp_max": 1662801067869,
+      "future_history_entries_filtered": 0,
+      "target_history_entries_removed": 0,
+      "history_catalog_coverage": 0.04343373843151651
+    },
+    "test": {
+      "rows": 5650,
+      "users": 5532,
+      "items": 316,
+      "click_rate": 0.1785840707964602,
+      "timestamp_min": 1662801085972,
+      "timestamp_max": 1662984112373,
+      "future_history_entries_filtered": 0,
+      "target_history_entries_removed": 0,
+      "history_catalog_coverage": 0.04518602964037724
+    }
+  }
+}

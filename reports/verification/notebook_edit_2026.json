@@ -1,0 +1,18 @@
+[
+  {
+    "notebook": "02",
+    "cells": 16
+  },
+  {
+    "notebook": "05",
+    "cells": 20
+  },
+  {
+    "notebook": "06",
+    "cells": 16
+  },
+  {
+    "config": "configs/baseline.json",
+    "full_history_vectors": true
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "notebook": "01_data_audit",
+    "status": "ok",
+    "executed_code_cells": 8
+  },
+  {
+    "notebook": "02_feature_engineering",
+    "status": "ok",
+    "executed_code_cells": 7
+  },
+  {
+    "notebook": "05_ctr_models",
+    "status": "ok",
+    "executed_code_cells": 9
+  },
+  {
+    "notebook": "06_evaluation",
+    "status": "ok",
+    "executed_code_cells": 7
+  }
+]

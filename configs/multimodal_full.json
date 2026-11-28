@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "catalog_size": 4000,
+  "k": 5,
+  "train_fraction": 0.7,
+  "valid_fraction": 0.15,
+  "source_root": "C:/Users/imans/Desktop/EID2/WebMining/compet",
+  "interaction_path": "WWW2025_MMCTR_Challenge-main/data/MicroLens_1M_x2/train.parquet",
+  "full_history_vectors": true
+}

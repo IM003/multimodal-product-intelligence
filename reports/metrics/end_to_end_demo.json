@@ -1,0 +1,68 @@
+{
+  "query": {
+    "item_id": 8637,
+    "title": "Battle for Dignity, the one losing isn't just you but also your dignity #BailiShouyue #KissSheep"
+  },
+  "visual_neighbors": [
+    {
+      "item_id": 38213,
+      "title": "Little Treasure Sword, Big Treasure Sword Slash~ Have you memorized the mantra? #DawnOfTanks",
+      "cosine": 0.946732223033905
+    },
+    {
+      "item_id": 40610,
+      "title": "It's enough to have seen the flower bloom, why bother about to whom it belongs.",
+      "cosine": 0.946681797504425
+    },
+    {
+      "item_id": 26550,
+      "title": "Calmness allows people to see more. #HonorofKings #HonorofKingsGuide #DetailedOperations",
+      "cosine": 0.9409595131874084
+    },
+    {
+      "item_id": 53511,
+      "title": "Raging Iron: This Yi has something dirty on him! #Hilarious Video of Honor of Kings",
+      "cosine": 0.9402959942817688
+    },
+    {
+      "item_id": 14674,
+      "title": "You can quickly end the game once the conditions are met later on. #HonorofKings #AdvancedTechniques",
+      "cosine": 0.9396210312843323
+    }
+  ],
+  "image_text_recommendations": [
+    {
+      "item_id": 41774,
+      "title": "The Quality Bureau crashes the live streams of major broadcasters, Green Devil and above go online with #BailiShouyue #KissSheep",
+      "cosine": 0.9428706169128418
+    },
+    {
+      "item_id": 26550,
+      "title": "Calmness allows people to see more. #HonorofKings #HonorofKingsGuide #DetailedOperations",
+      "cosine": 0.9422313570976257
+    },
+    {
+      "item_id": 53511,
+      "title": "Raging Iron: This Yi has something dirty on him! #Hilarious Video of Honor of Kings",
+      "cosine": 0.9404138922691345
+    },
+    {
+      "item_id": 14674,
+      "title": "You can quickly end the game once the conditions are met later on. #HonorofKings #AdvancedTechniques",
+      "cosine": 0.9400234818458557
+    },
+    {
+      "item_id": 55208,
+      "title": "Galo: Lielie protect me Su Li: Completely crazy #HonorofKingsTeamFight",
+      "cosine": 0.9392207860946655
+    }
+  ],
+  "ctr_example": {
+    "item_id": 8637,
+    "observed_label": 0,
+    "predicted_click_probability": 0.19513506444441214,
+    "model": "mean_rate",
+    "scope": "Exemple issu du test local, contenus vidéo MicroLens"
+  },
+  "limits": "Embeddings fournis, sans vignettes sources. Score CTR disponible pour le seul événement de démonstration sauvegardé."
+}

@@ -1,0 +1,4 @@
+split,rows,future_history_entries_filtered,target_history_entries_removed,history_catalog_coverage
+train,137638,0,0,1.0
+validation,5038,0,0,1.0
+test,5650,0,0,1.0

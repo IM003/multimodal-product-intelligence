@@ -1,0 +1,386 @@
+[
+  {
+    "mode": "attributes",
+    "query_id": 47,
+    "query_title": "The blood-signed resort island tutorial is here! Learning it means gaining, and it's incredibly useful.",
+    "neighbors": [
+      {
+        "item_id": 91590,
+        "cosine": 0.0,
+        "title": "Tag someone who can always be by your side. #YamahaR6 #LoveMotorcycles #PromoteMotorcycleCulture"
+      },
+      {
+        "item_id": 91624,
+        "cosine": 0.0,
+        "title": "If only I had such awareness when I was a kid #brat #flirting"
+      },
+      {
+        "item_id": 91648,
+        "cosine": 0.0,
+        "title": "Watch the practice room version of 'Nezha', where the young protagonist's innocence and bravery shine through in every movement, exuding a proud and noble demeanor 🔥"
+      },
+      {
+        "item_id": 91662,
+        "cosine": 0.0,
+        "title": "Wrap cotton thread around a glass bottle, pour alcohol over it, and light it to cut the glass bottle? #ScienceExperiment"
+      },
+      {
+        "item_id": 91670,
+        "cosine": 0.0,
+        "title": "East Star Shines Bright # Comedy # Loving You Was a Mistake"
+      }
+    ]
+  },
+  {
+    "mode": "attributes",
+    "query_id": 2655,
+    "query_title": "I will inherit everything from my father, including you, Mother!",
+    "neighbors": [
+      {
+        "item_id": 150,
+        "cosine": 0.7071067811865476,
+        "title": "The regret of Naruto and Sasuke not being together should be made up for by you! #SummerHeatwave"
+      },
+      {
+        "item_id": 7498,
+        "cosine": 0.7071067811865476,
+        "title": "The crystal source that Bear Two had unexpectedly activated Bald Qiang's guitar #SummerStrike"
+      },
+      {
+        "item_id": 8479,
+        "cosine": 0.7071067811865476,
+        "title": "This is a green potion that can make you invisible, but not completely invisible #SummerStrike"
+      },
+      {
+        "item_id": 16551,
+        "cosine": 0.7071067811865476,
+        "title": "Summer Strike"
+      },
+      {
+        "item_id": 83669,
+        "cosine": 0.7071067811865476,
+        "title": "A Long and Lonely Redemption #SummerStrike"
+      }
+    ]
+  },
+  {
+    "mode": "attributes",
+    "query_id": 11741,
+    "query_title": "Being @mentioned is a kind of happiness; if being @mentioned while watching butterflies fluttering in the sky, it will bring triple happiness. #MentionTheOneYouWantToMention",
+    "neighbors": [
+      {
+        "item_id": 91624,
+        "cosine": 0.0,
+        "title": "If only I had such awareness when I was a kid #brat #flirting"
+      },
+      {
+        "item_id": 91648,
+        "cosine": 0.0,
+        "title": "Watch the practice room version of 'Nezha', where the young protagonist's innocence and bravery shine through in every movement, exuding a proud and noble demeanor 🔥"
+      },
+      {
+        "item_id": 91662,
+        "cosine": 0.0,
+        "title": "Wrap cotton thread around a glass bottle, pour alcohol over it, and light it to cut the glass bottle? #ScienceExperiment"
+      },
+      {
+        "item_id": 91670,
+        "cosine": 0.0,
+        "title": "East Star Shines Bright # Comedy # Loving You Was a Mistake"
+      },
+      {
+        "item_id": 91715,
+        "cosine": 0.0,
+        "title": "20 Dian Wei VS 20 King Kai #GameStarPlan"
+      }
+    ]
+  },
+  {
+    "mode": "image",
+    "query_id": 47,
+    "query_title": "The blood-signed resort island tutorial is here! Learning it means gaining, and it's incredibly useful.",
+    "neighbors": [
+      {
+        "item_id": 59445,
+        "cosine": 0.8351228833198547,
+        "title": "Island Full House Area Strategy Guide, G Port Strategy Guide #Game #PUBGMobile #PUBGMobileGuide"
+      },
+      {
+        "item_id": 81159,
+        "cosine": 0.8025382161140442,
+        "title": "One-minute guide to the strongest jungle play strategy! #HongYiEsportsRecruitment #HongYiEsportsOne-on-OnePrivateLessons"
+      },
+      {
+        "item_id": 88734,
+        "cosine": 0.7933348417282104,
+        "title": "Help me count how many times I've played the six sets without losing a life #SubwaySurvivorsGuide #SubwaySurvivors #SubwaySurvivorsTutorial"
+      },
+      {
+        "item_id": 40205,
+        "cosine": 0.7821454405784607,
+        "title": "It's okay to criticize my teammates, but not me #PUBGMobile #WhoIsTheTraitor #TelegraphOperator"
+      },
+      {
+        "item_id": 86167,
+        "cosine": 0.7783655524253845,
+        "title": "I keep running just to catch up with the hopeful self I once was #PeaceElite #InternetAddictTeen"
+      }
+    ]
+  },
+  {
+    "mode": "image",
+    "query_id": 2655,
+    "query_title": "I will inherit everything from my father, including you, Mother!",
+    "neighbors": [
+      {
+        "item_id": 12349,
+        "cosine": 0.7893549203872681,
+        "title": "Where are you now, later on? Where are you now, later on (female version)? Da Qiang's sincerity was misplaced! Did Xiao Lanhua ever consider the feelings of the Venerated One when she lost the bone orchid every time?"
+      },
+      {
+        "item_id": 3738,
+        "cosine": 0.7829245328903198,
+        "title": "Whether you are a demon, a immortal, or a mortal, who cares? I just want to protect you for the rest of your life! #FushengYin #FushengYinPremiere #FushengYinIsTheBest"
+      },
+      {
+        "item_id": 43458,
+        "cosine": 0.7796861529350281,
+        "title": "Betrayed by my lover in the last life, I will pay back everything in this life."
+      },
+      {
+        "item_id": 78007,
+        "cosine": 0.7700930833816528,
+        "title": "The movie where Zhou Xun made the biggest sacrifice, featuring intimate scenes with a 300-jin (about 600-pound) overweight actor, is simply unbearable to watch!"
+      },
+      {
+        "item_id": 14315,
+        "cosine": 0.7649816870689392,
+        "title": "Wutong was still kind in the end and did not ask Linglong to go with him #GatherForPhotosynthesisPlanCreators #LiuLi"
+      }
+    ]
+  },
+  {
+    "mode": "image",
+    "query_id": 11741,
+    "query_title": "Being @mentioned is a kind of happiness; if being @mentioned while watching butterflies fluttering in the sky, it will bring triple happiness. #MentionTheOneYouWantToMention",
+    "neighbors": [
+      {
+        "item_id": 34971,
+        "cosine": 0.7366246581077576,
+        "title": "Apple snails as bait, harvest: cleaner + apple snails, outcome: alligator snapping turtle is very happy #apple_snail #recording_my_rural_life #fishing"
+      },
+      {
+        "item_id": 46816,
+        "cosine": 0.7259575724601746,
+        "title": "Healing Scenery #lovestory #myworld"
+      },
+      {
+        "item_id": 45600,
+        "cosine": 0.7075198292732239,
+        "title": "Being mentioned to see hydrangeas in the water is truly a very happy and romantic thing! #SinAndLove #HealingScenery #ExploreBeautyOnKuaishou"
+      },
+      {
+        "item_id": 81072,
+        "cosine": 0.6948782205581665,
+        "title": "Zhou WeiGuo saved his brother all by himself #KuaishouFilmNewHeatPlan"
+      },
+      {
+        "item_id": 58222,
+        "cosine": 0.6927083730697632,
+        "title": "Can't foreigners eat offal? The uncle rolls the sheep's intestine into meat sticks, roasts them for three hours over a fire, so delicious that you'll lick the plate #Food"
+      }
+    ]
+  },
+  {
+    "mode": "text",
+    "query_id": 47,
+    "query_title": "The blood-signed resort island tutorial is here! Learning it means gaining, and it's incredibly useful.",
+    "neighbors": [
+      {
+        "item_id": 34709,
+        "cosine": 0.18463358270716956,
+        "title": "Resort Island Sound Localization (Edge Hanging) #SoundLocalization #PUBG #ResortIsland"
+      },
+      {
+        "item_id": 64486,
+        "cosine": 0.18423403034128116,
+        "title": "Signed it! Xiaodasha successfully obtained the visa to return home! #RussianRuralLoveStory #OverseasLife"
+      },
+      {
+        "item_id": 7725,
+        "cosine": 0.17185264433074243,
+        "title": "Red Blood Cells Group Island Operation #KuaishouHotDramaPlan #ISpecialForceSharpBlade #ChasingGoodDramasOnKuaishou"
+      },
+      {
+        "item_id": 28301,
+        "cosine": 0.16539192492396781,
+        "title": "??? I don't get it 😅 not a drop of blood #PeaceKeeperElite"
+      },
+      {
+        "item_id": 64532,
+        "cosine": 0.16380921461493037,
+        "title": "It has been a long wait for this video on Luna's card knife tutorial, which took me about half a month to organize. I hope everyone who watches the video will find it useful! Don't forget to show your support if you learn something! #LunaTutorial"
+      }
+    ]
+  },
+  {
+    "mode": "text",
+    "query_id": 2655,
+    "query_title": "I will inherit everything from my father, including you, Mother!",
+    "neighbors": [
+      {
+        "item_id": 19092,
+        "cosine": 0.2181569009919765,
+        "title": "My favorite quote from Mengqi: Everything can be blown up~"
+      },
+      {
+        "item_id": 43458,
+        "cosine": 0.21387746313180167,
+        "title": "Betrayed by my lover in the last life, I will pay back everything in this life."
+      },
+      {
+        "item_id": 81020,
+        "cosine": 0.20281102251926453,
+        "title": "Father-in-law is in a good mood today, everything tastes delicious #Food #FatherInLaw"
+      },
+      {
+        "item_id": 58500,
+        "cosine": 0.18983102176792266,
+        "title": "Your father has always been thinking about you. It's not that he doesn't want to spend time with you, but he has to bear the responsibility of being a father and earn money to support you. You have no idea how much your father has sacrificed for you... #FortuneDiary #SummerHeat #KuaishouCinema"
+      },
+      {
+        "item_id": 73899,
+        "cosine": 0.18447213726910516,
+        "title": "You Jian I Guess, everything is a dried fish"
+      }
+    ]
+  },
+  {
+    "mode": "text",
+    "query_id": 11741,
+    "query_title": "Being @mentioned is a kind of happiness; if being @mentioned while watching butterflies fluttering in the sky, it will bring triple happiness. #MentionTheOneYouWantToMention",
+    "neighbors": [
+      {
+        "item_id": 45600,
+        "cosine": 0.23167217170019994,
+        "title": "Being mentioned to see hydrangeas in the water is truly a very happy and romantic thing! #SinAndLove #HealingScenery #ExploreBeautyOnKuaishou"
+      },
+      {
+        "item_id": 8909,
+        "cosine": 0.15767756064316785,
+        "title": "5th wedding anniversary, happiness increasing year by year"
+      },
+      {
+        "item_id": 1716,
+        "cosine": 0.14547156128335192,
+        "title": "The Korean brother is celebrating his birthday in China for the first time, and he was surprised with a lively Boston lobster. The happiness of the three siblings from China and Korea will last for a long time~ #KoreanBrother #BostonLobster #HappyBirthday"
+      },
+      {
+        "item_id": 62716,
+        "cosine": 0.14475954047504624,
+        "title": "The final episode of the TV drama 'Cheer Up, Mom', everyone has found their own place and happiness. Do you like this ending? #IWatchGoodDramasOnKuaishou"
+      },
+      {
+        "item_id": 31602,
+        "cosine": 0.14031047110067818,
+        "title": "Not afraid of a man being handsome, but afraid of a man being bad #UndercoverReturns #KiwiMustWatch"
+      }
+    ]
+  },
+  {
+    "mode": "multimodal",
+    "query_id": 47,
+    "query_title": "The blood-signed resort island tutorial is here! Learning it means gaining, and it's incredibly useful.",
+    "neighbors": [
+      {
+        "item_id": 14000,
+        "cosine": 0.8682574285884053,
+        "title": "Every time I turn on the microphone to play games, people always ask if I'm a boy or a girl. Do you have any good suggestions on how to make them know I'm a girl just by hearing my voice?"
+      },
+      {
+        "item_id": 89263,
+        "cosine": 0.8629411533384146,
+        "title": "Encountering a deadly sway on the motorcycle journey, the female rider slid several meters with her bike, rendering the motorcycle a total loss."
+      },
+      {
+        "item_id": 45994,
+        "cosine": 0.8518282264681559,
+        "title": "I finally got to use the eight-power telescope once, and they still caused trouble. I won't help next time, humph."
+      },
+      {
+        "item_id": 50364,
+        "cosine": 0.8504078957132083,
+        "title": "Subway Escape Challenge S12K Enter Three Maps Radiation Zone to Earn 3M, This Guy Sneaks Over to Eat Sweet Potatoes While Big White Opens the Box"
+      },
+      {
+        "item_id": 39137,
+        "cosine": 0.8502564616567572,
+        "title": "My wife is getting fatter the more she eats, and she gets upset when I say something about it. I really don't mean to criticize her."
+      }
+    ]
+  },
+  {
+    "mode": "multimodal",
+    "query_id": 2655,
+    "query_title": "I will inherit everything from my father, including you, Mother!",
+    "neighbors": [
+      {
+        "item_id": 39638,
+        "cosine": 0.7746397857411079,
+        "title": "Do you believe in love that grows over time? #SummerHeatwave"
+      },
+      {
+        "item_id": 27451,
+        "cosine": 0.7672578265755293,
+        "title": "Shi Hao discovers the true secret of Yue Chan, and Liu Shen makes a stunning entrance barefoot #SummerStrike"
+      },
+      {
+        "item_id": 843,
+        "cosine": 0.761010315089263,
+        "title": "Linghu Chong battles Dongfang Bubai to save Ren Yingying #SummerStrike"
+      },
+      {
+        "item_id": 85748,
+        "cosine": 0.7597715065530407,
+        "title": "The most unique extinct soul beast, never seen in the past and will not appear in the future #SummerStrike"
+      },
+      {
+        "item_id": 16511,
+        "cosine": 0.7562455805534553,
+        "title": "These two guys always fight when they meet, haha 😄 #SummerSmackdown"
+      }
+    ]
+  },
+  {
+    "mode": "multimodal",
+    "query_id": 11741,
+    "query_title": "Being @mentioned is a kind of happiness; if being @mentioned while watching butterflies fluttering in the sky, it will bring triple happiness. #MentionTheOneYouWantToMention",
+    "neighbors": [
+      {
+        "item_id": 16526,
+        "cosine": 0.6692669739968262,
+        "title": "After the tide went out, some seafood was stranded. Ah Ping's harvest from the beach was really good."
+      },
+      {
+        "item_id": 50521,
+        "cosine": 0.6546064576799315,
+        "title": "The Daily Life of the God King 111: The Love and Rivalry Between Dao Ye and Jue Ji"
+      },
+      {
+        "item_id": 40971,
+        "cosine": 0.6480491987862825,
+        "title": "Start missing your lipstick"
+      },
+      {
+        "item_id": 67370,
+        "cosine": 0.6383123630877289,
+        "title": "SpongeBob's Bikini Bottom has an additional 'Bubble City' right next to it, and even the Krusty Krab has opened a branch here!"
+      },
+      {
+        "item_id": 22117,
+        "cosine": 0.6351713638955605,
+        "title": "The Evolution of the Divine Mosquito - Episode 8: Once again evolving into a bloodthirsty demon mosquito, I didn't expect to encounter a cat demon causing trouble. #HeQuApp"
+      }
+    ]
+  }
+]

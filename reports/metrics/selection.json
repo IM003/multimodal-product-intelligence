@@ -1,0 +1,11 @@
+{
+  "criterion": "validation_log_loss",
+  "best_individual": "logistic_image",
+  "ensemble_members": [
+    "logistic_image",
+    "boosting_tabular"
+  ],
+  "ensemble_retained": false,
+  "selected": "logistic_image",
+  "test_used_for_selection": false
+}

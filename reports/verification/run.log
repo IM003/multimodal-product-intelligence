@@ -1,0 +1,26 @@
+Chargement catalogue
+Lecture des interactions par lots
+Features train 137638
+Features validation 5038
+Features test 5650
+Entraînement logistic_tabular
+Entraînement logistic_image
+Entraînement logistic_text
+Entraînement logistic_multimodal
+Entraînement boosting_tabular
+              model      split  log_loss  roc_auc  average_precision    brier
+          mean_rate validation  0.454745 0.500000           0.167725 0.140345
+          mean_rate       test  0.470131 0.500000           0.178584 0.146966
+   logistic_tabular validation  0.455062 0.514225           0.185108 0.140453
+   logistic_tabular       test  0.470748 0.493549           0.179406 0.147176
+     logistic_image validation  0.454997 0.494054           0.167991 0.140427
+     logistic_image       test  0.470363 0.495994           0.177392 0.147041
+      logistic_text validation  0.454809 0.489975           0.164861 0.140365
+      logistic_text       test  0.470173 0.497278           0.185288 0.146979
+logistic_multimodal validation  0.455238 0.518245           0.175429 0.140552
+logistic_multimodal       test  0.471638 0.491791           0.184286 0.147473
+   boosting_tabular validation  0.464464 0.509511           0.183976 0.143866
+   boosting_tabular       test  0.483886 0.492507           0.209832 0.150882
+ ensemble_candidate validation  0.457244 0.509015           0.183500 0.141232
+ ensemble_candidate       test  0.473708 0.492549           0.207225 0.148002
+Modèle retenu sur validation : mean_rate

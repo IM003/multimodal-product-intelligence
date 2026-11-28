@@ -1,0 +1,7 @@
+{
+  "item_id": 8637,
+  "observed_label": 0,
+  "predicted_click_probability": 0.2777084869217668,
+  "model": "logistic_image",
+  "scope": "Exemple issu du test local, contenus vidéo MicroLens"
+}

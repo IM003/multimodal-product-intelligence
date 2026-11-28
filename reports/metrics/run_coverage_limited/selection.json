@@ -1,0 +1,11 @@
+{
+  "criterion": "validation_log_loss",
+  "best_individual": "mean_rate",
+  "ensemble_members": [
+    "logistic_text",
+    "boosting_tabular"
+  ],
+  "ensemble_retained": false,
+  "selected": "mean_rate",
+  "test_used_for_selection": false
+}

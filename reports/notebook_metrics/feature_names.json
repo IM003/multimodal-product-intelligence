@@ -1,0 +1,18 @@
+{
+  "tabular": [
+    "tag_count",
+    "title_length",
+    "log_history_length",
+    "history_available"
+  ],
+  "image": [
+    "image_profile_cosine",
+    "image_max_cosine",
+    "image_mean_cosine"
+  ],
+  "text": [
+    "text_profile_cosine",
+    "text_max_cosine",
+    "text_mean_cosine"
+  ]
+}

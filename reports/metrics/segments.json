@@ -1,0 +1,10 @@
+[
+  {
+    "segment": "history_available",
+    "rows": 5650,
+    "log_loss": 0.47780444951940243,
+    "roc_auc": 0.4870996199043771,
+    "average_precision": 0.17055698690844714,
+    "brier": 0.1494404898928183
+  }
+]

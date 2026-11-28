@@ -1,0 +1,237 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Résultats du prototype multimodal</title>
+<style>body{font:16px/1.6 system-ui;max-width:1100px;margin:40px auto;padding:20px;color:#172333}h1,h2{color:#153c57}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #ccd6de;text-align:left;padding:8px}pre{white-space:pre-wrap;background:#f2f5f8;padding:20px}img{max-width:100%}.state{padding:20px;background:#fff3cd}</style>
+<h1>Recherche et prédiction de clic multimodales</h1><p class="state">Pipeline exécuté. Aucun gain CTR démontré face au taux moyen. Recherche sur embeddings fonctionnelle ; pertinence visuelle non validée.</p>
+<h2>Données réelles</h2><p>Le catalogue réel contient des vidéos MicroLens. Les images brutes ne sont pas disponibles dans les ressources reliées aux identifiants : le module visuel interroge les embeddings CLIP RN50 déjà fournis. L’extraction locale, la recherche par nouvelle image et les vignettes ne sont pas validées. Les titres et tags sont disponibles. Aucun résultat de ce benchmark ne prouve une performance sur des produits marchands.</p><pre>{
+  &quot;train&quot;: {
+    &quot;rows&quot;: 137638,
+    &quot;users&quot;: 123010,
+    &quot;items&quot;: 2268,
+    &quot;click_rate&quot;: 0.19513506444441214,
+    &quot;timestamp_min&quot;: 1635975994295,
+    &quot;timestamp_max&quot;: 1662557218515,
+    &quot;future_history_entries_filtered&quot;: 0,
+    &quot;target_history_entries_removed&quot;: 0,
+    &quot;history_catalog_coverage&quot;: 0.043492976951735325
+  },
+  &quot;validation&quot;: {
+    &quot;rows&quot;: 5038,
+    &quot;users&quot;: 4949,
+    &quot;items&quot;: 342,
+    &quot;click_rate&quot;: 0.16772528781262405,
+    &quot;timestamp_min&quot;: 1662557251617,
+    &quot;timestamp_max&quot;: 1662801067869,
+    &quot;future_history_entries_filtered&quot;: 0,
+    &quot;target_history_entries_removed&quot;: 0,
+    &quot;history_catalog_coverage&quot;: 0.04343373843151651
+  },
+  &quot;test&quot;: {
+    &quot;rows&quot;: 5650,
+    &quot;users&quot;: 5532,
+    &quot;items&quot;: 316,
+    &quot;click_rate&quot;: 0.1785840707964602,
+    &quot;timestamp_min&quot;: 1662801085972,
+    &quot;timestamp_max&quot;: 1662984112373,
+    &quot;future_history_entries_filtered&quot;: 0,
+    &quot;target_history_entries_removed&quot;: 0,
+    &quot;history_catalog_coverage&quot;: 0.04518602964037724
+  }
+}</pre>
+<h2>Résultats mesurés</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>split</th>
+      <th>log_loss</th>
+      <th>roc_auc</th>
+      <th>average_precision</th>
+      <th>brier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>mean_rate</td>
+      <td>validation</td>
+      <td>0.454745</td>
+      <td>0.500000</td>
+      <td>0.167725</td>
+      <td>0.140345</td>
+    </tr>
+    <tr>
+      <td>mean_rate</td>
+      <td>test</td>
+      <td>0.470131</td>
+      <td>0.500000</td>
+      <td>0.178584</td>
+      <td>0.146966</td>
+    </tr>
+    <tr>
+      <td>logistic_tabular</td>
+      <td>validation</td>
+      <td>0.455062</td>
+      <td>0.514225</td>
+      <td>0.185108</td>
+      <td>0.140453</td>
+    </tr>
+    <tr>
+      <td>logistic_tabular</td>
+      <td>test</td>
+      <td>0.470748</td>
+      <td>0.493549</td>
+      <td>0.179406</td>
+      <td>0.147176</td>
+    </tr>
+    <tr>
+      <td>logistic_image</td>
+      <td>validation</td>
+      <td>0.454997</td>
+      <td>0.494054</td>
+      <td>0.167991</td>
+      <td>0.140427</td>
+    </tr>
+    <tr>
+      <td>logistic_image</td>
+      <td>test</td>
+      <td>0.470363</td>
+      <td>0.495994</td>
+      <td>0.177392</td>
+      <td>0.147041</td>
+    </tr>
+    <tr>
+      <td>logistic_text</td>
+      <td>validation</td>
+      <td>0.454809</td>
+      <td>0.489975</td>
+      <td>0.164861</td>
+      <td>0.140365</td>
+    </tr>
+    <tr>
+      <td>logistic_text</td>
+      <td>test</td>
+      <td>0.470173</td>
+      <td>0.497278</td>
+      <td>0.185288</td>
+      <td>0.146979</td>
+    </tr>
+    <tr>
+      <td>logistic_multimodal</td>
+      <td>validation</td>
+      <td>0.455238</td>
+      <td>0.518245</td>
+      <td>0.175429</td>
+      <td>0.140552</td>
+    </tr>
+    <tr>
+      <td>logistic_multimodal</td>
+      <td>test</td>
+      <td>0.471638</td>
+      <td>0.491791</td>
+      <td>0.184286</td>
+      <td>0.147473</td>
+    </tr>
+    <tr>
+      <td>boosting_tabular</td>
+      <td>validation</td>
+      <td>0.464464</td>
+      <td>0.509511</td>
+      <td>0.183976</td>
+      <td>0.143866</td>
+    </tr>
+    <tr>
+      <td>boosting_tabular</td>
+      <td>test</td>
+      <td>0.483886</td>
+      <td>0.492507</td>
+      <td>0.209832</td>
+      <td>0.150882</td>
+    </tr>
+    <tr>
+      <td>ensemble_candidate</td>
+      <td>validation</td>
+      <td>0.457244</td>
+      <td>0.509015</td>
+      <td>0.183500</td>
+      <td>0.141232</td>
+    </tr>
+    <tr>
+      <td>ensemble_candidate</td>
+      <td>test</td>
+      <td>0.473708</td>
+      <td>0.492549</td>
+      <td>0.207225</td>
+      <td>0.148002</td>
+    </tr>
+  </tbody>
+</table><p>Sur ce protocole, aucun modèle entraîné ne dépasse le taux moyen en Log Loss de validation. La fusion et le boosting ne démontrent aucun gain. La PR est rapportée par Average Precision (AP), pas par aire trapézoïdale ; le taux de clic donne son repère naïf. Les AUC sont proches du hasard. Les profils sont peu couverts par le sous-catalogue et les résumés de similarité peuvent perdre beaucoup d’information. Le modèle constant ne personnalise pas : conserver cette limite dans toute présentation. Aucun intervalle de confiance n’a été calculé, et de petits écarts ne doivent pas être surinterprétés.</p><img src="ctr_curves.png" alt="Courbes ROC et précision rappel réelles">
+<h2>Un exemple complet</h2><pre>{
+  &quot;query&quot;: {
+    &quot;item_id&quot;: 8637,
+    &quot;title&quot;: &quot;Battle for Dignity, the one losing isn&#x27;t just you but also your dignity #BailiShouyue #KissSheep&quot;
+  },
+  &quot;visual_neighbors&quot;: [
+    {
+      &quot;item_id&quot;: 38213,
+      &quot;title&quot;: &quot;Little Treasure Sword, Big Treasure Sword Slash~ Have you memorized the mantra? #DawnOfTanks&quot;,
+      &quot;cosine&quot;: 0.946732223033905
+    },
+    {
+      &quot;item_id&quot;: 40610,
+      &quot;title&quot;: &quot;It&#x27;s enough to have seen the flower bloom, why bother about to whom it belongs.&quot;,
+      &quot;cosine&quot;: 0.946681797504425
+    },
+    {
+      &quot;item_id&quot;: 26550,
+      &quot;title&quot;: &quot;Calmness allows people to see more. #HonorofKings #HonorofKingsGuide #DetailedOperations&quot;,
+      &quot;cosine&quot;: 0.9409595131874084
+    },
+    {
+      &quot;item_id&quot;: 53511,
+      &quot;title&quot;: &quot;Raging Iron: This Yi has something dirty on him! #Hilarious Video of Honor of Kings&quot;,
+      &quot;cosine&quot;: 0.9402959942817688
+    },
+    {
+      &quot;item_id&quot;: 14674,
+      &quot;title&quot;: &quot;You can quickly end the game once the conditions are met later on. #HonorofKings #AdvancedTechniques&quot;,
+      &quot;cosine&quot;: 0.9396210312843323
+    }
+  ],
+  &quot;image_text_recommendations&quot;: [
+    {
+      &quot;item_id&quot;: 41774,
+      &quot;title&quot;: &quot;The Quality Bureau crashes the live streams of major broadcasters, Green Devil and above go online with #BailiShouyue #KissSheep&quot;,
+      &quot;cosine&quot;: 0.9428706169128418
+    },
+    {
+      &quot;item_id&quot;: 26550,
+      &quot;title&quot;: &quot;Calmness allows people to see more. #HonorofKings #HonorofKingsGuide #DetailedOperations&quot;,
+      &quot;cosine&quot;: 0.9422313570976257
+    },
+    {
+      &quot;item_id&quot;: 53511,
+      &quot;title&quot;: &quot;Raging Iron: This Yi has something dirty on him! #Hilarious Video of Honor of Kings&quot;,
+      &quot;cosine&quot;: 0.9404138922691345
+    },
+    {
+      &quot;item_id&quot;: 14674,
+      &quot;title&quot;: &quot;You can quickly end the game once the conditions are met later on. #HonorofKings #AdvancedTechniques&quot;,
+      &quot;cosine&quot;: 0.9400234818458557
+    },
+    {
+      &quot;item_id&quot;: 55208,
+      &quot;title&quot;: &quot;Galo: Lielie protect me Su Li: Completely crazy #HonorofKingsTeamFight&quot;,
+      &quot;cosine&quot;: 0.9392207860946655
+    }
+  ],
+  &quot;ctr_example&quot;: {
+    &quot;item_id&quot;: 8637,
+    &quot;observed_label&quot;: 0,
+    &quot;predicted_click_probability&quot;: 0.19513506444441214,
+    &quot;model&quot;: &quot;mean_rate&quot;,
+    &quot;scope&quot;: &quot;Exemple issu du test local, contenus vidéo MicroLens&quot;
+  },
+  &quot;limits&quot;: &quot;Embeddings fournis, sans vignettes sources. Score CTR disponible pour le seul événement de démonstration sauvegardé.&quot;
+}</pre>
+<h2>Interprétation et limites</h2><p>Les fichiers error_examples.csv et segments.json exposent les négatifs les plus scorés, les positifs les moins scorés et la qualité selon la couverture historique. Avec le modèle constant retenu, ces scores sont ex æquo et ne forment pas une explication causale des erreurs. Pour la recherche, vérifier manuellement les trois requêtes fixes dans retrieval_examples.json : noter 0 (hors sujet), 1 (thème proche), 2 (fortement similaire), séparément pour le titre et, lorsque disponibles, les images. Sans vignettes, seule la cohérence textuelle peut être examinée ; la pertinence visuelle reste non validée. Priorité suivante : élargir la couverture des vecteurs historiques et mesurer l’apport sur validation dans un nouveau protocole à test encore fermé.</p><p>KNN exact avec distance cosinus, vecteurs normalisés et retrait de la requête. Comparaison : tags seuls, CLIP seul, TF-IDF des titres seul, et concaténation normalisée tags/CLIP/BERT à poids égaux. La démonstration rapide utilise une fusion CLIP/BERT à poids égaux, distincte de l’ablation à trois modalités. K=5 fixe la taille de présentation, sans prétention d’optimalité. L’index est construit sur le catalogue complet connu ; le vocabulaire TF-IDF n’intervient pas dans le CTR. Aucune Precision@K, Recall@K ou NDCG n’est annoncée : les tags ne constituent pas des jugements indépendants de pertinence et les négatifs du challenge ne sont pas des jugements exhaustifs du catalogue.</p>
+<h2>Reproduction</h2><pre>python -m src.run --config configs/baseline.json
+python -m pytest tests -q
+python -m src.demo
+python -m src.report</pre></html>
