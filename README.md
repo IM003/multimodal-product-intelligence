@@ -184,6 +184,6 @@ multimodal-product-intelligence/
 
 ## 14. Auteur
 
-**Ibrahim MOUSSA MANSOUR**, étudiant en Master 2 Web Intelligence et Science des Données (Fès), en double diplôme avec l'Institut Galilée de l'Université Sorbonne Paris Nord. Cofondateur et responsable technique de PULSAR Consulting, trois ans d'expérience en développement d'applications (FlutterFlow, Supabase). Recherche un PFE en Data ou Intelligence Artificielle.
+**Ibrahim MOUSSA MANSOUR**, étudiant en Master 2 Web Intelligence et Science des Données (Fès), en double diplôme avec l'Institut Galilée de l'Université Sorbonne Paris Nord.
 
 [Profil GitHub](https://github.com/IM003)
