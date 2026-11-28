@@ -76,7 +76,7 @@ Preuves : `reports/verification/notebook_rewrite.json` et `.log`. Six notebooks 
 Les nouveaux résultats se trouvent dans `reports/notebook_metrics/`, les figures dans `reports/notebook_figures/` et les futurs intermédiaires dans `data/processed/notebooks/`.
 Aucune donnée, aucun modèle ou hyperparamètre n’a été modifié pour améliorer les performances. Les limites du MVP initial demeurent.
 
-## Mise à jour du 28 novembre 2026, session Vibe : couverture historique étendue
+## Mise à jour du 28 novembre 2026 : couverture historique étendue
 
 Ce qui vient d'être fait, avec preuves :
 
@@ -101,3 +101,7 @@ Prochaine action unique : écrire `app/streamlit_app.py` et vérifier qu'il dém
 - Une capture d'écran réelle de l'app n'a pas pu être prise automatiquement (panneau navigateur indisponible dans la session) : ouvrir http://localhost:8517 (serveur lancé) et capturer manuellement pour le README.
 
 Prochaine action unique : créer le dépôt distant GitHub, y pousser la branche `main`, puis compléter l'évaluation manuelle des voisins (protocole 0/1/2) dès que des images autorisées sont disponibles.
+
+## Publication GitHub
+
+Dépôt publié : https://github.com/IM003/multimodal-product-intelligence (branche main, commits e7ec17c et précédents, poussé et vérifié par ls-remote). Reste à faire par Ibrahim : captures d'écran de l'app Streamlit ajoutées au README, puis passage du dépôt en Public.
