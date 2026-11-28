@@ -1,0 +1,11 @@
+work/
+data/raw/
+data/interim/
+data/processed/
+__pycache__/
+.pytest_cache/
+*.parquet
+*.joblib
+*.npz
+.env
+.venv/
