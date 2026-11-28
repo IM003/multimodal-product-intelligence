@@ -92,3 +92,12 @@ Ce qui vient d'être fait, avec preuves :
 Ce qui reste : application Streamlit, mise à jour README/docs/MODEL_CARD avec les nouveaux chiffres, tests pytest, init git et commits locaux. Publication GitHub non autorisée à ce stade.
 
 Prochaine action unique : écrire `app/streamlit_app.py` et vérifier qu'il démarre.
+
+## Fin de session : démonstration Streamlit et dépôt Git
+
+- `app/streamlit_app.py` écrit et vérifié : serveur démarré (HTTP 200, health OK), chargement des données et de la prédiction validés hors navigateur. Le score interactif est personnalisé (0,162 avec 2 contenus d'historique, 0,258 avec 10, 0,049 sans historique pour le même contenu proposé). Un premier défaut a été trouvé et corrigé grâce à cette vérification : le modèle retenu (`logistic_image`) n'attend que ses 3 colonnes.
+- Dépôt Git initialisé (branche `main`), deux commits locaux : socle du projet, puis couverture étendue + Streamlit. Aucun fichier lourd (parquet, npz, joblib) ni secret tracké ; `data/processed/` et `work/` restent ignorés. La publication GitHub reste à faire : elle nécessite un dépôt distant et l'accord d'Ibrahim.
+- Documentation mise à jour avec les nouveaux chiffres : README, MODEL_CARD, DECISIONS (D11, D12). Tests pytest : 6 réussis. Copies des notebooks dans `outputs/notebooks/`.
+- Une capture d'écran réelle de l'app n'a pas pu être prise automatiquement (panneau navigateur indisponible dans la session) : ouvrir http://localhost:8517 (serveur lancé) et capturer manuellement pour le README.
+
+Prochaine action unique : créer le dépôt distant GitHub, y pousser la branche `main`, puis compléter l'évaluation manuelle des voisins (protocole 0/1/2) dès que des images autorisées sont disponibles.
